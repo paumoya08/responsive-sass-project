@@ -1,0 +1,53 @@
+/* More Information */
+.more-info {
+  padding: 60px 0;
+}
+
+.more-info-content {
+  // parte / total (container) x 100
+  // 540 / 1200 (container) x 100
+
+  width: 45%;
+  float: left;
+  margin-top: 265px;
+  margin-right: 5%;
+
+  p {
+    margin-bottom: 35px;
+  }
+}
+
+.more-info-image {
+  // parte / total (container) x 100
+  // 600 / 1200 (container) x 100
+  width: 50%;
+  float: left;
+  img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .more-info {
+    padding: 40px 0;
+  }
+
+  .more-info-content,
+  .more-info-image {
+    width: 100%;
+    float: none;
+    margin: 0;
+    text-align: center;
+  }
+
+  .more-info-content {
+    margin-bottom: 30px;
+  }
+
+  .more-info-image img {
+    width: 100%;
+    height: auto;
+  }
+
+}

@@ -1,0 +1,60 @@
+/* Header */
+#header {
+  margin: 40px 0;
+  position: relative;
+}
+
+#nav {
+  float: right;
+}
+
+#nav a {
+  // 14 / 16
+  font-size: 0.87rem;
+  font-weight: 400;
+  color: #333333;
+  text-decoration: none;
+  margin-left: 73px;
+}
+
+#nav a + a {
+  margin-left: 73px;
+}
+
+#logo {
+  /* float: left; */
+  position: absolute;
+  left: 0;
+}
+
+#menu-link {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  #header {
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  #logo {
+    position: static;
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  #nav {
+    float: none;
+  }
+
+  #nav a {
+    display: block;
+    margin: 15px 0;
+  }
+
+  #nav a + a {
+    margin-left: 0;
+  }
+
+}

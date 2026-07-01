@@ -1,0 +1,152 @@
+@media only screen and (max-width: $movil-breakpoint) {
+
+  /* Generales */
+  body {
+    font-size: $sizeDefault;
+  }
+
+  .space-wrapper {
+    padding: 40px 0;
+  }
+
+  /* Header */
+  #header {
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  #logo {
+    position: static;
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  #nav {
+    float: none;
+    text-align: center;
+
+    a {
+      display: block;
+      margin: 15px 0;
+    }
+
+    a + a {
+      margin-left: 0;
+    }
+  }
+
+  /* Inspiration */
+  #inspiration-header {
+    margin-bottom: 40px;
+  }
+
+  .inspiration-gallery {
+    img {
+      width: 100%;
+      float: none;
+      margin: 0 0 20px;
+    }
+  }
+
+  /* Features */
+  .feature-item {
+    width: 100%;
+    float: none;
+    margin: 0 0 30px;
+    text-align: center;
+
+    > div {
+      float: none;
+    }
+  }
+
+  .feature-item-content {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  /* More information */
+  .more-info {
+    padding: 40px 0;
+  }
+
+  .more-info-content,
+  .more-info-image {
+    width: 100%;
+    float: none;
+    margin: 0;
+    text-align: center;
+  }
+
+  .more-info-content {
+    margin-bottom: 30px;
+  }
+
+  .more-info-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Section Content */
+  .section-content-header {
+    margin-bottom: 40px;
+  }
+
+  .section-content-gallery {
+
+    > div {
+      width: 100%;
+      float: none;
+      margin: 0 0 30px;
+    }
+
+    div + div {
+      margin-left: 0;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  /* Newsletter */
+  form {
+    margin-top: 30px;
+  }
+
+  input[type="email"],
+  input[type="submit"] {
+    width: 100%;
+    float: none;
+    box-sizing: border-box;
+  }
+
+  input[type="email"] {
+    margin-bottom: 15px;
+  }
+
+  /* Footer */
+  .footer-left,
+  .footer-right {
+    width: 100%;
+    float: none;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .footer-right {
+    margin-top: 30px;
+
+    img {
+      width: 48%;
+      float: left;
+      margin-bottom: 10px;
+
+      + img {
+        margin-left: 4%;
+      }
+    }
+  }
+
+}

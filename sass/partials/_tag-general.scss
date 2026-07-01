@@ -1,0 +1,76 @@
+/* Estilos Generales / Globales */
+html {
+  font-size: $sizeDefault + 2;
+}
+
+body {
+  font-family: $font;
+  font-size: $sizeDefault;
+}
+
+@function font-size($size, $fzparent) {
+  @return ($size/$fzparent) + rem;
+}
+
+h2 {
+  // em = valor / padre;
+  // 32 / 16 = 2em
+
+  font-size: 2rem;
+  // font-size: font-size(32, $sizeDefault);
+  color: $color-primary;
+  /* reset */
+  margin: 0;
+
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: $color-primary;
+  /* reset */
+  margin: 0;
+}
+
+p {
+  // 20 / 16
+  font-size: 1.25rem;
+  color: #666666;
+  line-height: 39px;
+  /* reset */
+  margin: 0;
+}
+
+p.small {
+  font-size: 1rem;
+  color: $color-primary;
+}
+
+@media (max-width: 768px) {
+
+  html {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: center;
+  }
+
+  p.small {
+    font-size: 0.9rem;
+  }
+
+}

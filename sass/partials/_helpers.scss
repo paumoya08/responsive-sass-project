@@ -1,0 +1,62 @@
+/* Helper */
+.container {
+  max-width: $container-big;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.container-small {
+  max-width: $container-small;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.btn {
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+  background-color: #054c73;
+  padding: 24px 10px;
+  display: inline-block;
+}
+
+.btn.big {
+  padding: 24px 57px;
+}
+
+.bg-light {
+  background-color: #f2f5ff;
+}
+
+.space-wrapper {
+  padding: 60px 0;
+}
+
+@media (max-width: 768px) {
+
+  .container,
+  .container-small {
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  .space-wrapper {
+    padding: 40px 0;
+  }
+
+  .btn,
+  .btn.big {
+    padding: 16px 30px;
+    font-size: 0.9rem;
+  }
+
+}
